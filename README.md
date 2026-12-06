@@ -154,16 +154,11 @@ Monthly numbers were corrected to total annual deaths from the national statisti
 ### Botswana - Monthly (complete)
 2015 onward: [Statistics Botswana - Vital Statistics](https://www.statsbots.org.bw/latest-publications?title=&field_keywords_value=&field_release_date_value%5Bmin%5D%5Bdate%5D=&field_release_date_value%5Bmax%5D%5Bdate%5D=&field_sector_nid=782)
 
-### Brazil - Monthly 
+### Brazil - Monthly (complete)
 
-2015 to 2023: Brazil Ministry of Health Sistema de Informação sobre Mortalidade (SIM): <https://opendatasus.saude.gov.br/dataset/sim>
+2015 to 2024: [Brazil Ministry of Health Sistema de Informação sobre Mortalidade (SIM)](https://dadosabertos.saude.gov.br/dataset/sim).
 
-2024 January onward: Brazilian Civil Registry (RC): <https://transparencia.registrocivil.org.br/registros>\
-In Brazil, the RC is the most up to date source of all-cause mortality. However, it is downward biased compared to the official final figures from SIM due to delayed registration. In order to account for this, the monthly counts from the RC are corrected using the ratio between total deaths in SIM 2022 (1,544,266) to total deaths in RC 2022 (1,503,262).
-
-Monthly deaths in Brazil that have been corrected for delayed registration were rounded to one significant digit to emphasize they were adjusted. When comprehensive SIM data is available, no correction is conducted.
-
-We thank [Marcelo Oliveira](https://github.com/capyvara) and [Otavio Ranzani](https://github.com/oranzani/) for their help on this.
+We thank [Marcelo Oliveira](https://github.com/capyvara) and [Otavio Ranzani](https://github.com/oranzani/) for their contributions.
 
 ### Brunei - Monthly (complete)
 
@@ -275,13 +270,10 @@ On June 2nd, 2021 - We obtained monthly number of deaths in Hong Kong by month o
 
 2015 onward: [Weekly deaths data (Persian Calendar ISO Weeks)](https://www.sabteahval.ir/avej/Page.aspx?mId=49826&ID=3273&Page=Magazines/SquareshowMagazine) transformed to average daily, then aggregated to ISO 8601 weeks.
 
-### Ireland - Weekly
+### Ireland - Weekly (complete)
 
-2015 - 2023: Ireland Central Statistics Office (CSO) - Vital Statistics Annual Reports: <https://data.cso.ie/table/VSD39>. Ireland provides daily death counts. We summed them up to form weekly death counts.
-
-2024: Ireland Central Statistics Office (CSO) - weekly data based on the web-scarped series from rip.ie as available from [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/demo_r_mwk_ts) (See [Measuring Mortality Using Public Data Sources](https://data.cso.ie/table/RIP02)).
-
-Note that figures from rip.ie are preliminary and might change.
+2015 - 2024: [Ireland Central Statistics Office (CSO) - Vital Statistics Annual Reports](https://data.cso.ie/table/VSD39) 
+Ireland provides daily death counts. We summed them up to form weekly death counts.
 
 ### Israel - Weekly (complete)
 
