@@ -156,9 +156,7 @@ Monthly numbers were corrected to total annual deaths from the national statisti
 
 ### Brazil - Monthly (complete)
 
-2015 to 2024: [Brazil Ministry of Health Sistema de Informação sobre Mortalidade (SIM)](https://dadosabertos.saude.gov.br/dataset/sim).
-
-We thank [Marcelo Oliveira](https://github.com/capyvara) and [Otavio Ranzani](https://github.com/oranzani/) for their contributions.
+2015 onward: Ministry of Health's Mortality Information System (Sistema de Informações sobre Mortalidade, SIM), available through [DATASUS](https://datasus.saude.gov.br/mortalidade-desde-1996-pela-cid-10/)
 
 ### Brunei - Monthly (complete)
 
