@@ -52,9 +52,9 @@ Additionally, we collect weekly data from EuroStat for the five French Overseas 
 
 ### Algeria - Monthly 
 
-2018 to 2023: Office National des Statistiques [Démographie Algérienne](https://www.ons.dz/spip.php?rubrique182).
+2015 to 2023: Office National des Statistiques [Démographie Algérienne](https://www.ons.dz/spip.php?rubrique182).
 
-2018-2019 values were digitized using [WebPlotDigitizer](https://github.com/ankitrohatgi/WebPlotDigitizer). These are shown with one significant digit to emphasize this.
+2017-2019 values were digitized using [WebPlotDigitizer](https://github.com/ankitrohatgi/WebPlotDigitizer). These are shown with one significant digit to emphasize this.
 
 ### Andorra - Monthly 
 
@@ -153,6 +153,9 @@ Monthly numbers were corrected to total annual deaths from the national statisti
 
 ### Botswana - Monthly (complete)
 2015 onward: [Statistics Botswana - Vital Statistics](https://www.statsbots.org.bw/latest-publications?title=&field_keywords_value=&field_release_date_value%5Bmin%5D%5Bdate%5D=&field_release_date_value%5Bmax%5D%5Bdate%5D=&field_sector_nid=782)
+
+Note: in 2015, the VS report deaths by month table refereed to death registrations (including late registration from before 2015). 
+This has been fixed by using the total annual deaths that occurred in 2015, appropriated to months from digitizing Chart 23.
 
 ### Brazil - Monthly (complete)
 
